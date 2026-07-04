@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+.env
+.envs
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
